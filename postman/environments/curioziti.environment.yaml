@@ -1,0 +1,11 @@
+name: curioziti
+values:
+  - key: baseUrl
+    value: http://localhost:8080
+    enabled: true
+  - key: testEmail
+    value: ""
+    enabled: true
+  - key: testPassword
+    value: ""
+    enabled: true
