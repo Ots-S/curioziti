@@ -1,0 +1,35 @@
+name: Backend
+
+on:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: curioziti
+          POSTGRES_USER: curioziti
+          POSTGRES_PASSWORD: curioziti
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U curioziti -d curioziti"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Run tests
+        working-directory: backend
+        run: ./mvnw test
