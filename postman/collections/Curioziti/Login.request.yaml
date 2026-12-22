@@ -10,6 +10,6 @@ body:
   type: json
   content: |-
     {
-      "email": "ada@example.com",
-      "password": "motdepasse"
+      "email": "{{testEmail}}",
+      "password": "{{testPassword}}"
     }

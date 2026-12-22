@@ -51,7 +51,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"email\": \"ada@example.com\",\n  \"password\": \"motdepasse\",\n  \"displayName\": \"Ada\"\n}",
+          "raw": "{\n  \"email\": \"{{testEmail}}\",\n  \"password\": \"{{testPassword}}\",\n  \"displayName\": \"Ada\"\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -77,7 +77,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"email\": \"ada@example.com\",\n  \"password\": \"motdepasse\"\n}",
+          "raw": "{\n  \"email\": \"{{testEmail}}\",\n  \"password\": \"{{testPassword}}\"\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -103,7 +103,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"email\": \"ada@example.com\",\n  \"password\": \"mauvais-mdp\"\n}",
+          "raw": "{\n  \"email\": \"{{testEmail}}\",\n  \"password\": \"wrong-password\"\n}",
           "options": {
             "raw": {
               "language": "json"
