@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: curioziti-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: curioziti
+      POSTGRES_USER: curioziti
+      POSTGRES_PASSWORD: curioziti
+    volumes:
+      - curioziti_pgdata:/var/lib/postgresql/data
+
+volumes:
+  curioziti_pgdata:

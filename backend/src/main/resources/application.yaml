@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/curioziti
+    username: curioziti
+    password: curioziti
+jpa:
+  open-in-view: false

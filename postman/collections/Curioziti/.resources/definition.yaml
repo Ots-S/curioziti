@@ -1,0 +1,16 @@
+$kind: collection
+name: Curioziti
+description: Requêtes backend Curioziti
+variables:
+  - key: baseUrl
+    value: http://localhost:8080
+scripts:
+  - type: http:beforeRequest
+    language: text/javascript
+    code: |-
+      const jar = pm.cookies.jar();
+      jar.get(pm.variables.get('baseUrl') || 'http://localhost:8080', 'XSRF-TOKEN', (err, value) => {
+        if (value) {
+          pm.request.headers.upsert({ key: 'X-XSRF-TOKEN', value: value });
+        }
+      });
